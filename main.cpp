@@ -10,25 +10,6 @@ void parity_count() {
     (void)odds;
 }
 
-void is_palindrome() {
-    std::string text = "level";
-    bool palindrome = true;
-    for (std::size_t i = 0; i < text.size() / 2; ++i) {
-        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
-    }
-    (void)palindrome;
-}
-
-void digit_product() {
-    int n = 2345;
-    int product = 1;
-    while (n > 0) {
-        product *= (n % 10);
-        n /= 10;
-    }
-    (void)product;
-}
-
 void gcd_triple() {
     int a = 24, b = 36, c = 60;
     int g = a;
@@ -39,15 +20,17 @@ void gcd_triple() {
 }
 
 extern "C" int quiet_beacon();
-extern "C" void silver_cove();
-extern "C" void sable_prism();
+extern "C" void lucid_boulder();
+extern "C" void verdant_meadow();
+extern "C" void cedar_bridge();
+extern "C" void swift_willow();
 
 int main() {
     parity_count();
-    is_palindrome();
-    digit_product();
     gcd_triple();
-    silver_cove();
-    sable_prism();
+    lucid_boulder();
+    verdant_meadow();
+    cedar_bridge();
+    swift_willow();
     return quiet_beacon();
 }
